@@ -4511,7 +4511,25 @@
       "american": "tumbler",
       "category": "sports",
       "generated_at": "2026-11-29T01:03:29.228909"
+    },
+    {
+      "british": "skimp",
+      "american": "scrimp",
+      "category": "food and drink",
+      "generated_at": "2026-11-29T16:37:24.214587"
+    },
+    {
+      "british": "platform",
+      "american": "dock",
+      "category": "transport",
+      "generated_at": "2026-11-29T16:37:24.214596"
+    },
+    {
+      "british": "parlour",
+      "american": "parlor",
+      "category": "housing",
+      "generated_at": "2026-11-29T16:37:24.214598"
     }
   ],
-  "last_updated": "2026-11-29T01:03:29.228911"
+  "last_updated": "2026-11-29T16:37:24.214599"
 }
