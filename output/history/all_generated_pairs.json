@@ -4493,7 +4493,25 @@
       "american": "sod",
       "category": "housing",
       "generated_at": "2026-11-28T16:29:47.241185"
+    },
+    {
+      "british": "toll",
+      "american": "charge",
+      "category": "transport",
+      "generated_at": "2026-11-29T01:03:29.228896"
+    },
+    {
+      "british": "footballer",
+      "american": "player",
+      "category": "sports",
+      "generated_at": "2026-11-29T01:03:29.228908"
+    },
+    {
+      "british": "gymnast",
+      "american": "tumbler",
+      "category": "sports",
+      "generated_at": "2026-11-29T01:03:29.228909"
     }
   ],
-  "last_updated": "2026-11-28T16:29:47.241187"
+  "last_updated": "2026-11-29T01:03:29.228911"
 }
