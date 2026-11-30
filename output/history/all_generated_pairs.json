@@ -4529,7 +4529,25 @@
       "american": "parlor",
       "category": "housing",
       "generated_at": "2026-11-29T16:37:24.214598"
+    },
+    {
+      "british": "hoc",
+      "american": "club",
+      "category": "school",
+      "generated_at": "2026-11-30T01:48:59.493543"
+    },
+    {
+      "british": "gulf",
+      "american": "gully",
+      "category": "school",
+      "generated_at": "2026-11-30T01:48:59.493551"
+    },
+    {
+      "british": "cloakroom",
+      "american": "coatroom",
+      "category": "school",
+      "generated_at": "2026-11-30T01:48:59.493552"
     }
   ],
-  "last_updated": "2026-11-29T16:37:24.214599"
+  "last_updated": "2026-11-30T01:48:59.493553"
 }
