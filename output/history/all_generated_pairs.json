@@ -4547,7 +4547,25 @@
       "american": "coatroom",
       "category": "school",
       "generated_at": "2026-11-30T01:48:59.493552"
+    },
+    {
+      "british": "revision",
+      "american": "review",
+      "category": "school",
+      "generated_at": "2026-11-30T20:39:24.706112"
+    },
+    {
+      "british": "rebound",
+      "american": "pickup",
+      "category": "sports",
+      "generated_at": "2026-11-30T20:39:24.706121"
+    },
+    {
+      "british": "router",
+      "american": "modem",
+      "category": "technology",
+      "generated_at": "2026-11-30T20:39:24.706123"
     }
   ],
-  "last_updated": "2026-11-30T01:48:59.493553"
+  "last_updated": "2026-11-30T20:39:24.706126"
 }
