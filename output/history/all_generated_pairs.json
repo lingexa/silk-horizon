@@ -4601,7 +4601,25 @@
       "american": "homework",
       "category": "school",
       "generated_at": "2026-12-02T05:12:14.211342"
+    },
+    {
+      "british": "goggles",
+      "american": "glasses",
+      "category": "sports",
+      "generated_at": "2026-12-02T15:58:34.151891"
+    },
+    {
+      "british": "ruck",
+      "american": "scrum",
+      "category": "sports",
+      "generated_at": "2026-12-02T15:58:34.151902"
+    },
+    {
+      "british": "champion",
+      "american": "titleholder",
+      "category": "sports",
+      "generated_at": "2026-12-02T15:58:34.151903"
     }
   ],
-  "last_updated": "2026-12-02T05:12:14.211344"
+  "last_updated": "2026-12-02T15:58:34.151905"
 }
