@@ -4583,7 +4583,25 @@
       "american": "edema",
       "category": "health",
       "generated_at": "2026-12-01T09:16:56.816906"
+    },
+    {
+      "british": "hymn",
+      "american": "song",
+      "category": "school",
+      "generated_at": "2026-12-02T05:12:14.211328"
+    },
+    {
+      "british": "blackboard",
+      "american": "chalkboard",
+      "category": "school",
+      "generated_at": "2026-12-02T05:12:14.211340"
+    },
+    {
+      "british": "prep",
+      "american": "homework",
+      "category": "school",
+      "generated_at": "2026-12-02T05:12:14.211342"
     }
   ],
-  "last_updated": "2026-12-01T09:16:56.816908"
+  "last_updated": "2026-12-02T05:12:14.211344"
 }
