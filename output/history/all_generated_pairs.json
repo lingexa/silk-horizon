@@ -4619,7 +4619,25 @@
       "american": "titleholder",
       "category": "sports",
       "generated_at": "2026-12-02T15:58:34.151903"
+    },
+    {
+      "british": "jolly",
+      "american": "cruise",
+      "category": "transport",
+      "generated_at": "2026-12-04T16:32:44.607174"
+    },
+    {
+      "british": "diary",
+      "american": "journal",
+      "category": "workplace",
+      "generated_at": "2026-12-04T16:32:44.607185"
+    },
+    {
+      "british": "forms",
+      "american": "classes",
+      "category": "school",
+      "generated_at": "2026-12-04T16:32:44.607186"
     }
   ],
-  "last_updated": "2026-12-02T15:58:34.151905"
+  "last_updated": "2026-12-04T16:32:44.607188"
 }
