@@ -4655,7 +4655,25 @@
       "american": "bowl",
       "category": "sports",
       "generated_at": "2026-12-05T02:17:16.966715"
+    },
+    {
+      "british": "remedy",
+      "american": "cure",
+      "category": "health",
+      "generated_at": "2026-12-05T16:43:23.001902"
+    },
+    {
+      "british": "haemoglobin",
+      "american": "hemoglobin",
+      "category": "health",
+      "generated_at": "2026-12-05T16:43:23.001910"
+    },
+    {
+      "british": "modem",
+      "american": "router",
+      "category": "technology",
+      "generated_at": "2026-12-05T16:43:23.001912"
     }
   ],
-  "last_updated": "2026-12-05T02:17:16.966716"
+  "last_updated": "2026-12-05T16:43:23.001914"
 }
