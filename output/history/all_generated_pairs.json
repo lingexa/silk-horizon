@@ -4637,7 +4637,25 @@
       "american": "classes",
       "category": "school",
       "generated_at": "2026-12-04T16:32:44.607186"
+    },
+    {
+      "british": "spats",
+      "american": "gaiters",
+      "category": "clothing",
+      "generated_at": "2026-12-05T02:17:16.966702"
+    },
+    {
+      "british": "aerobics",
+      "american": "jazzercise",
+      "category": "sports",
+      "generated_at": "2026-12-05T02:17:16.966713"
+    },
+    {
+      "british": "cup",
+      "american": "bowl",
+      "category": "sports",
+      "generated_at": "2026-12-05T02:17:16.966715"
     }
   ],
-  "last_updated": "2026-12-04T16:32:44.607188"
+  "last_updated": "2026-12-05T02:17:16.966716"
 }
