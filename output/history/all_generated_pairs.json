@@ -4691,7 +4691,25 @@
       "american": "hospitalization",
       "category": "health",
       "generated_at": "2026-12-06T01:31:15.691654"
+    },
+    {
+      "british": "lean-to",
+      "american": "shed",
+      "category": "housing",
+      "generated_at": "2026-12-06T16:42:25.613438"
+    },
+    {
+      "british": "engrossed",
+      "american": "absorbed",
+      "category": "shopping",
+      "generated_at": "2026-12-06T16:42:25.613448"
+    },
+    {
+      "british": "bumbersome",
+      "american": "cumbersome",
+      "category": "shopping",
+      "generated_at": "2026-12-06T16:42:25.613449"
     }
   ],
-  "last_updated": "2026-12-06T01:31:15.691656"
+  "last_updated": "2026-12-06T16:42:25.613450"
 }
