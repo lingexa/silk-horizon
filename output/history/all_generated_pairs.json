@@ -4673,7 +4673,25 @@
       "american": "router",
       "category": "technology",
       "generated_at": "2026-12-05T16:43:23.001912"
+    },
+    {
+      "british": "terms",
+      "american": "semesters",
+      "category": "school",
+      "generated_at": "2026-12-06T01:31:15.691641"
+    },
+    {
+      "british": "round",
+      "american": "inning",
+      "category": "sports",
+      "generated_at": "2026-12-06T01:31:15.691653"
+    },
+    {
+      "british": "hospitalisation",
+      "american": "hospitalization",
+      "category": "health",
+      "generated_at": "2026-12-06T01:31:15.691654"
     }
   ],
-  "last_updated": "2026-12-05T16:43:23.001914"
+  "last_updated": "2026-12-06T01:31:15.691656"
 }
