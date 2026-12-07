@@ -4727,7 +4727,25 @@
       "american": "stomach",
       "category": "health",
       "generated_at": "2026-12-07T01:46:30.943547"
+    },
+    {
+      "british": "tingly",
+      "american": "bubbly",
+      "category": "food and drink",
+      "generated_at": "2026-12-07T21:09:55.822266"
+    },
+    {
+      "british": "braiziers",
+      "american": "braziers",
+      "category": "clothing",
+      "generated_at": "2026-12-07T21:09:55.822280"
+    },
+    {
+      "british": "block",
+      "american": "building",
+      "category": "housing",
+      "generated_at": "2026-12-07T21:09:55.822281"
     }
   ],
-  "last_updated": "2026-12-07T01:46:30.943549"
+  "last_updated": "2026-12-07T21:09:55.822282"
 }
