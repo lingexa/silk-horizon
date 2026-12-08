@@ -4763,7 +4763,25 @@
       "american": "pre-natal",
       "category": "health",
       "generated_at": "2026-12-08T06:40:59.446181"
+    },
+    {
+      "british": "rounders",
+      "american": "softball",
+      "category": "sports",
+      "generated_at": "2026-12-08T19:54:36.201198"
+    },
+    {
+      "british": "racing",
+      "american": "running",
+      "category": "sports",
+      "generated_at": "2026-12-08T19:54:36.201209"
+    },
+    {
+      "british": "bandages",
+      "american": "dressings",
+      "category": "health",
+      "generated_at": "2026-12-08T19:54:36.201210"
     }
   ],
-  "last_updated": "2026-12-08T06:40:59.446182"
+  "last_updated": "2026-12-08T19:54:36.201212"
 }
