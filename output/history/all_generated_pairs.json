@@ -4745,7 +4745,25 @@
       "american": "building",
       "category": "housing",
       "generated_at": "2026-12-07T21:09:55.822281"
+    },
+    {
+      "british": "becoming",
+      "american": "flattering",
+      "category": "clothing",
+      "generated_at": "2026-12-08T06:40:59.446168"
+    },
+    {
+      "british": "tackles",
+      "american": "plays",
+      "category": "sports",
+      "generated_at": "2026-12-08T06:40:59.446180"
+    },
+    {
+      "british": "ante-natal",
+      "american": "pre-natal",
+      "category": "health",
+      "generated_at": "2026-12-08T06:40:59.446181"
     }
   ],
-  "last_updated": "2026-12-07T21:09:55.822282"
+  "last_updated": "2026-12-08T06:40:59.446182"
 }
