@@ -4799,7 +4799,25 @@
       "american": "cup",
       "category": "sports",
       "generated_at": "2026-12-09T04:34:34.754967"
+    },
+    {
+      "british": "fags",
+      "american": "cigarettes",
+      "category": "food and drink",
+      "generated_at": "2026-12-09T22:55:51.031459"
+    },
+    {
+      "british": "cycle",
+      "american": "bike",
+      "category": "transport",
+      "generated_at": "2026-12-09T22:55:51.031471"
+    },
+    {
+      "british": "puck",
+      "american": "disk",
+      "category": "sports",
+      "generated_at": "2026-12-09T22:55:51.031472"
     }
   ],
-  "last_updated": "2026-12-09T04:34:34.754968"
+  "last_updated": "2026-12-09T22:55:51.031473"
 }
