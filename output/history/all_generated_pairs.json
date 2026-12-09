@@ -4781,7 +4781,25 @@
       "american": "dressings",
       "category": "health",
       "generated_at": "2026-12-08T19:54:36.201210"
+    },
+    {
+      "british": "moped",
+      "american": "scooter",
+      "category": "transport",
+      "generated_at": "2026-12-09T04:34:34.754955"
+    },
+    {
+      "british": "motorbike",
+      "american": "motorcycle",
+      "category": "transport",
+      "generated_at": "2026-12-09T04:34:34.754965"
+    },
+    {
+      "british": "trophy",
+      "american": "cup",
+      "category": "sports",
+      "generated_at": "2026-12-09T04:34:34.754967"
     }
   ],
-  "last_updated": "2026-12-08T19:54:36.201212"
+  "last_updated": "2026-12-09T04:34:34.754968"
 }
