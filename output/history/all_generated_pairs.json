@@ -4817,7 +4817,25 @@
       "american": "disk",
       "category": "sports",
       "generated_at": "2026-12-09T22:55:51.031472"
+    },
+    {
+      "british": "restaurant",
+      "american": "eatery",
+      "category": "food and drink",
+      "generated_at": "2026-12-10T08:45:01.717063"
+    },
+    {
+      "british": "juncture",
+      "american": "crossing",
+      "category": "transport",
+      "generated_at": "2026-12-10T08:45:01.717078"
+    },
+    {
+      "british": "lineout",
+      "american": "throw-in",
+      "category": "sports",
+      "generated_at": "2026-12-10T08:45:01.717079"
     }
   ],
-  "last_updated": "2026-12-09T22:55:51.031473"
+  "last_updated": "2026-12-10T08:45:01.717080"
 }
