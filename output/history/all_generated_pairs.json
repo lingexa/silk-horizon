@@ -4835,7 +4835,25 @@
       "american": "throw-in",
       "category": "sports",
       "generated_at": "2026-12-10T08:45:01.717079"
+    },
+    {
+      "british": "luge",
+      "american": "sledding",
+      "category": "sports",
+      "generated_at": "2026-12-11T00:51:45.698290"
+    },
+    {
+      "british": "gymnastics",
+      "american": "tumbling",
+      "category": "sports",
+      "generated_at": "2026-12-11T00:51:45.698301"
+    },
+    {
+      "british": "canoeing",
+      "american": "kayaking",
+      "category": "sports",
+      "generated_at": "2026-12-11T00:51:45.698303"
     }
   ],
-  "last_updated": "2026-12-10T08:45:01.717080"
+  "last_updated": "2026-12-11T00:51:45.698304"
 }
