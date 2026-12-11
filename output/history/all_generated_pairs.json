@@ -4853,7 +4853,25 @@
       "american": "kayaking",
       "category": "sports",
       "generated_at": "2026-12-11T00:51:45.698303"
+    },
+    {
+      "british": "chumney",
+      "american": "chimney",
+      "category": "housing",
+      "generated_at": "2026-12-11T10:00:30.324061"
+    },
+    {
+      "british": "hoist",
+      "american": "crane",
+      "category": "housing",
+      "generated_at": "2026-12-11T10:00:30.324073"
+    },
+    {
+      "british": "goalscorer",
+      "american": "scorer",
+      "category": "sports",
+      "generated_at": "2026-12-11T10:00:30.324075"
     }
   ],
-  "last_updated": "2026-12-11T00:51:45.698304"
+  "last_updated": "2026-12-11T10:00:30.324076"
 }
