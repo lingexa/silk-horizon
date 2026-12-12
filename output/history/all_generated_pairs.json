@@ -4889,7 +4889,25 @@
       "american": "rough",
       "category": "transport",
       "generated_at": "2026-12-12T00:57:53.495929"
+    },
+    {
+      "british": "bowling",
+      "american": "ten-pins",
+      "category": "sports",
+      "generated_at": "2026-12-12T10:26:44.334263"
+    },
+    {
+      "british": "sailing",
+      "american": "yachting",
+      "category": "sports",
+      "generated_at": "2026-12-12T10:26:44.334274"
+    },
+    {
+      "british": "climbing",
+      "american": "mountaineering",
+      "category": "sports",
+      "generated_at": "2026-12-12T10:26:44.334274"
     }
   ],
-  "last_updated": "2026-12-12T00:57:53.495930"
+  "last_updated": "2026-12-12T10:26:44.334276"
 }
