@@ -4907,7 +4907,25 @@
       "american": "mountaineering",
       "category": "sports",
       "generated_at": "2026-12-12T10:26:44.334274"
+    },
+    {
+      "british": "gravel",
+      "american": "grape-nuts",
+      "category": "food and drink",
+      "generated_at": "2026-12-12T23:30:12.389594"
+    },
+    {
+      "british": "organise",
+      "american": "organize",
+      "category": "workplace",
+      "generated_at": "2026-12-12T23:30:12.389607"
+    },
+    {
+      "british": "jewellery",
+      "american": "jewelry",
+      "category": "workplace",
+      "generated_at": "2026-12-12T23:30:12.389608"
     }
   ],
-  "last_updated": "2026-12-12T10:26:44.334276"
+  "last_updated": "2026-12-12T23:30:12.389609"
 }
