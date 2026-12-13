@@ -4925,7 +4925,25 @@
       "american": "jewelry",
       "category": "workplace",
       "generated_at": "2026-12-12T23:30:12.389608"
+    },
+    {
+      "british": "sweatbreads",
+      "american": "sweetbreads",
+      "category": "food and drink",
+      "generated_at": "2026-12-13T08:24:25.696865"
+    },
+    {
+      "british": "step",
+      "american": "stair",
+      "category": "housing",
+      "generated_at": "2026-12-13T08:24:25.696876"
+    },
+    {
+      "british": "dizzy",
+      "american": "lightheaded",
+      "category": "health",
+      "generated_at": "2026-12-13T08:24:25.696877"
     }
   ],
-  "last_updated": "2026-12-12T23:30:12.389609"
+  "last_updated": "2026-12-13T08:24:25.696878"
 }
