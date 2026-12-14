@@ -4961,7 +4961,25 @@
       "american": "laboratory",
       "category": "school",
       "generated_at": "2026-12-13T23:20:18.267382"
+    },
+    {
+      "british": "tingle",
+      "american": "fizzy",
+      "category": "food and drink",
+      "generated_at": "2026-12-14T08:55:15.973620"
+    },
+    {
+      "british": "continuous",
+      "american": "ongoing",
+      "category": "school",
+      "generated_at": "2026-12-14T08:55:15.973632"
+    },
+    {
+      "british": "send-up",
+      "american": "parody",
+      "category": "school",
+      "generated_at": "2026-12-14T08:55:15.973633"
     }
   ],
-  "last_updated": "2026-12-13T23:20:18.267384"
+  "last_updated": "2026-12-14T08:55:15.973635"
 }
