@@ -4979,7 +4979,25 @@
       "american": "parody",
       "category": "school",
       "generated_at": "2026-12-14T08:55:15.973633"
+    },
+    {
+      "british": "chipolata",
+      "american": "frankfurter",
+      "category": "food and drink",
+      "generated_at": "2026-12-15T04:14:43.319234"
+    },
+    {
+      "british": "hedge",
+      "american": "fence",
+      "category": "housing",
+      "generated_at": "2026-12-15T04:14:43.319245"
+    },
+    {
+      "british": "baton",
+      "american": "stick",
+      "category": "sports",
+      "generated_at": "2026-12-15T04:14:43.319247"
     }
   ],
-  "last_updated": "2026-12-14T08:55:15.973635"
+  "last_updated": "2026-12-15T04:14:43.319249"
 }
