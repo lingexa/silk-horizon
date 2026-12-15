@@ -4997,7 +4997,25 @@
       "american": "stick",
       "category": "sports",
       "generated_at": "2026-12-15T04:14:43.319247"
+    },
+    {
+      "british": "chequered",
+      "american": "checkered",
+      "category": "sports",
+      "generated_at": "2026-12-15T14:55:47.334486"
+    },
+    {
+      "british": "sidelines",
+      "american": "touchline",
+      "category": "sports",
+      "generated_at": "2026-12-15T14:55:47.334494"
+    },
+    {
+      "british": "sore",
+      "american": "painful",
+      "category": "health",
+      "generated_at": "2026-12-15T14:55:47.334496"
     }
   ],
-  "last_updated": "2026-12-15T04:14:43.319249"
+  "last_updated": "2026-12-15T14:55:47.334498"
 }
