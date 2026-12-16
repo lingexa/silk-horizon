@@ -5015,7 +5015,25 @@
       "american": "painful",
       "category": "health",
       "generated_at": "2026-12-15T14:55:47.334496"
+    },
+    {
+      "british": "overcoat",
+      "american": "topcoat",
+      "category": "clothing",
+      "generated_at": "2026-12-16T03:20:21.784205"
+    },
+    {
+      "british": "roadhouse",
+      "american": "diner",
+      "category": "transport",
+      "generated_at": "2026-12-16T03:20:21.784216"
+    },
+    {
+      "british": "playpen",
+      "american": "playard",
+      "category": "school",
+      "generated_at": "2026-12-16T03:20:21.784217"
     }
   ],
-  "last_updated": "2026-12-15T14:55:47.334498"
+  "last_updated": "2026-12-16T03:20:21.784219"
 }
