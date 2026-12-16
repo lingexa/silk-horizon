@@ -5033,7 +5033,25 @@
       "american": "playard",
       "category": "school",
       "generated_at": "2026-12-16T03:20:21.784217"
+    },
+    {
+      "british": "handball",
+      "american": "volleyball",
+      "category": "sports",
+      "generated_at": "2026-12-16T09:08:24.805669"
+    },
+    {
+      "british": "bowler",
+      "american": "pitcher",
+      "category": "sports",
+      "generated_at": "2026-12-16T09:08:24.805681"
+    },
+    {
+      "british": "golfer",
+      "american": "putter",
+      "category": "sports",
+      "generated_at": "2026-12-16T09:08:24.805681"
     }
   ],
-  "last_updated": "2026-12-16T03:20:21.784219"
+  "last_updated": "2026-12-16T09:08:24.805683"
 }
