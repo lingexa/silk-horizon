@@ -5051,7 +5051,25 @@
       "american": "putter",
       "category": "sports",
       "generated_at": "2026-12-16T09:08:24.805681"
+    },
+    {
+      "british": "part-time",
+      "american": "parttime",
+      "category": "school",
+      "generated_at": "2026-12-16T18:31:39.218230"
+    },
+    {
+      "british": "specialise",
+      "american": "specialize",
+      "category": "school",
+      "generated_at": "2026-12-16T18:31:39.218240"
+    },
+    {
+      "british": "analysed",
+      "american": "analyzed",
+      "category": "school",
+      "generated_at": "2026-12-16T18:31:39.218241"
     }
   ],
-  "last_updated": "2026-12-16T09:08:24.805683"
+  "last_updated": "2026-12-16T18:31:39.218243"
 }
