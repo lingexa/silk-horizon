@@ -5087,7 +5087,25 @@
       "american": "sauce",
       "category": "food and drink",
       "generated_at": "2026-12-17T01:17:56.971826"
+    },
+    {
+      "british": "CV",
+      "american": "resume",
+      "category": "workplace",
+      "generated_at": "2026-12-17T14:45:41.342748"
+    },
+    {
+      "british": "perks",
+      "american": "benefits",
+      "category": "workplace",
+      "generated_at": "2026-12-17T14:45:41.342757"
+    },
+    {
+      "british": "javelin",
+      "american": "spear",
+      "category": "sports",
+      "generated_at": "2026-12-17T14:45:41.342757"
     }
   ],
-  "last_updated": "2026-12-17T01:17:56.971828"
+  "last_updated": "2026-12-17T14:45:41.342759"
 }
