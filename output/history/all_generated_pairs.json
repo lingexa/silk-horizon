@@ -5069,7 +5069,25 @@
       "american": "analyzed",
       "category": "school",
       "generated_at": "2026-12-16T18:31:39.218241"
+    },
+    {
+      "british": "roast",
+      "american": "bake",
+      "category": "food and drink",
+      "generated_at": "2026-12-17T01:17:56.971814"
+    },
+    {
+      "british": "whisk",
+      "american": "beat",
+      "category": "food and drink",
+      "generated_at": "2026-12-17T01:17:56.971825"
+    },
+    {
+      "british": "gravy",
+      "american": "sauce",
+      "category": "food and drink",
+      "generated_at": "2026-12-17T01:17:56.971826"
     }
   ],
-  "last_updated": "2026-12-16T18:31:39.218243"
+  "last_updated": "2026-12-17T01:17:56.971828"
 }
