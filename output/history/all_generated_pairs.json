@@ -5105,7 +5105,25 @@
       "american": "spear",
       "category": "sports",
       "generated_at": "2026-12-17T14:45:41.342757"
+    },
+    {
+      "british": "tub",
+      "american": "bathtub",
+      "category": "shopping",
+      "generated_at": "2026-12-17T23:22:48.573274"
+    },
+    {
+      "british": "bounces",
+      "american": "dribbles",
+      "category": "sports",
+      "generated_at": "2026-12-17T23:22:48.573285"
+    },
+    {
+      "british": "influenza",
+      "american": "flu",
+      "category": "health",
+      "generated_at": "2026-12-17T23:22:48.573287"
     }
   ],
-  "last_updated": "2026-12-17T14:45:41.342759"
+  "last_updated": "2026-12-17T23:22:48.573290"
 }
