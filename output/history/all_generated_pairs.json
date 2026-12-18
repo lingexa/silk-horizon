@@ -5123,7 +5123,25 @@
       "american": "flu",
       "category": "health",
       "generated_at": "2026-12-17T23:22:48.573287"
+    },
+    {
+      "british": "team",
+      "american": "squad",
+      "category": "sports",
+      "generated_at": "2026-12-18T14:31:36.979996"
+    },
+    {
+      "british": "lose",
+      "american": "defeat",
+      "category": "sports",
+      "generated_at": "2026-12-18T14:31:36.980007"
+    },
+    {
+      "british": "disinfect",
+      "american": "sterilize",
+      "category": "health",
+      "generated_at": "2026-12-18T14:31:36.980008"
     }
   ],
-  "last_updated": "2026-12-17T23:22:48.573290"
+  "last_updated": "2026-12-18T14:31:36.980010"
 }
