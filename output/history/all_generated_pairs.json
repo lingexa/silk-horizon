@@ -5141,7 +5141,25 @@
       "american": "sterilize",
       "category": "health",
       "generated_at": "2026-12-18T14:31:36.980008"
+    },
+    {
+      "british": "pepperami",
+      "american": "pepperoni",
+      "category": "food and drink",
+      "generated_at": "2026-12-18T23:23:08.952508"
+    },
+    {
+      "british": "ring",
+      "american": "call",
+      "category": "shopping",
+      "generated_at": "2026-12-18T23:23:08.952518"
+    },
+    {
+      "british": "groundsman",
+      "american": "groundskeepeer",
+      "category": "sports",
+      "generated_at": "2026-12-18T23:23:08.952519"
     }
   ],
-  "last_updated": "2026-12-18T14:31:36.980010"
+  "last_updated": "2026-12-18T23:23:08.952520"
 }
