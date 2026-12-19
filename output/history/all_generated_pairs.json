@@ -5159,7 +5159,25 @@
       "american": "groundskeepeer",
       "category": "sports",
       "generated_at": "2026-12-18T23:23:08.952519"
+    },
+    {
+      "british": "textbook",
+      "american": "workbook",
+      "category": "school",
+      "generated_at": "2026-12-19T13:43:22.875242"
+    },
+    {
+      "british": "saucepan",
+      "american": "pot",
+      "category": "shopping",
+      "generated_at": "2026-12-19T13:43:22.875252"
+    },
+    {
+      "british": "paediatrician",
+      "american": "pediatrician",
+      "category": "health",
+      "generated_at": "2026-12-19T13:43:22.875253"
     }
   ],
-  "last_updated": "2026-12-18T23:23:08.952520"
+  "last_updated": "2026-12-19T13:43:22.875255"
 }
