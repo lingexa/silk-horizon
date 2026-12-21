@@ -5177,7 +5177,25 @@
       "american": "pediatrician",
       "category": "health",
       "generated_at": "2026-12-19T13:43:22.875253"
+    },
+    {
+      "british": "invoice",
+      "american": "bill",
+      "category": "workplace",
+      "generated_at": "2026-12-21T17:24:08.108343"
+    },
+    {
+      "british": "trainee",
+      "american": "intern",
+      "category": "workplace",
+      "generated_at": "2026-12-21T17:24:08.108353"
+    },
+    {
+      "british": "promotion",
+      "american": "advancement",
+      "category": "workplace",
+      "generated_at": "2026-12-21T17:24:08.108355"
     }
   ],
-  "last_updated": "2026-12-19T13:43:22.875255"
+  "last_updated": "2026-12-21T17:24:08.108357"
 }
