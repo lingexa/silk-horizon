@@ -5213,7 +5213,25 @@
       "american": "whine",
       "category": "health",
       "generated_at": "2026-12-22T01:59:43.379741"
+    },
+    {
+      "british": "race",
+      "american": "match",
+      "category": "sports",
+      "generated_at": "2026-12-22T15:25:35.237353"
+    },
+    {
+      "british": "backhand",
+      "american": "forehand",
+      "category": "sports",
+      "generated_at": "2026-12-22T15:25:35.237362"
+    },
+    {
+      "british": "inning",
+      "american": "turn",
+      "category": "sports",
+      "generated_at": "2026-12-22T15:25:35.237364"
     }
   ],
-  "last_updated": "2026-12-22T01:59:43.379743"
+  "last_updated": "2026-12-22T15:25:35.237365"
 }
