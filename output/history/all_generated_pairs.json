@@ -5231,7 +5231,25 @@
       "american": "turn",
       "category": "sports",
       "generated_at": "2026-12-22T15:25:35.237364"
+    },
+    {
+      "british": "corrections",
+      "american": "marks",
+      "category": "school",
+      "generated_at": "2026-12-23T00:11:50.713926"
+    },
+    {
+      "british": "compulsory",
+      "american": "required",
+      "category": "school",
+      "generated_at": "2026-12-23T00:11:50.713938"
+    },
+    {
+      "british": "swot",
+      "american": "grind",
+      "category": "school",
+      "generated_at": "2026-12-23T00:11:50.713939"
     }
   ],
-  "last_updated": "2026-12-22T15:25:35.237365"
+  "last_updated": "2026-12-23T00:11:50.713940"
 }
